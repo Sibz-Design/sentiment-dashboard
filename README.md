@@ -44,3 +44,52 @@ Create a file named `.env` in the root of your project:
 
 ```env
 HUGGINGFACE_API_KEY=your_actual_token
+```
+
+---
+
+## 🚀 How to Clone and Run
+
+Follow these steps to get the application running on your local machine.
+
+**1. Clone the Repository**
+
+```bash
+git clone https://github.com/your-username/sentiment-dashboard.git
+cd sentiment-dashboard
+```
+
+**2. Create a Virtual Environment**
+
+It's recommended to use a virtual environment to keep dependencies isolated.
+
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
+```
+
+**3. Install Dependencies**
+
+Install all required packages from `requirements.txt`.
+
+```bash
+pip install -r requirements.txt
+```
+
+**4. Set Up Your API Key**
+
+Create a `.env` file in the root directory and add your Hugging Face API key:
+
+```env
+HUGGINGFACE_API_KEY=your_hf_api_token
+```
+
+**5. Run the App**
+
+Launch the Streamlit server.
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your default web browser.
